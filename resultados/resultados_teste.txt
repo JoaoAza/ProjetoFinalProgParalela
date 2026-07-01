@@ -1,0 +1,36 @@
+Este arquivo deve ser preenchido com os resultados obtidos no computador usado para testar o projeto.
+
+Exemplo de formato:
+
+Computador utilizado:
+Processador:
+Memoria RAM:
+Sistema operacional:
+Versao do Java:
+Quantidade de threads utilizadas:
+
+Resultado dos testes:
+
+Tamanho do vetor: 100000
+Media sequencial:
+Media paralela:
+Speed-up:
+Eficiencia:
+
+Tamanho do vetor: 500000
+Media sequencial:
+Media paralela:
+Speed-up:
+Eficiencia:
+
+Tamanho do vetor: 1000000
+Media sequencial:
+Media paralela:
+Speed-up:
+Eficiencia:
+
+Tamanho do vetor: 5000000
+Media sequencial:
+Media paralela:
+Speed-up:
+Eficiencia:
